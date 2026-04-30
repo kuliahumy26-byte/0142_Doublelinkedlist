@@ -127,4 +127,30 @@ public:
         delete current;
         cout << "record with roll number " << rollNo << " deleted" << endl;
     }
+
+    void traverse()
+    {
+        if (START == NULL)
+        {
+            cout << "\nList is empty" << endl;
+            return;
+        }
+
+        //step 1: mark first node as currentnode
+        Node *currentNode = START;
+
+        //step 2: repeat until currentnode = NULL
+        cout << "\nRecords in ascending order of roll bumber are\n";
+        int i = 0;
+        while (currentNode != NULL)
+        {
+            cout << i + 1 << ". " << currentNode->noMhs << endl;
+
+            //step 3: move to the next node
+            currentNode = currentNode->next;
+            i++;
+        }
+    }
+
+    
 };
