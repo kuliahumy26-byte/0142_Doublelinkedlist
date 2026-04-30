@@ -106,5 +106,12 @@ public:
             return;
         }
         
+        //step 2: if node is at the beginning
+        if (current == START)
+        {
+            START = current->next; //steo 2a: START = current.next;
+            if (START != NULL)
+                START->prev = NULL; //step 2b: START.prev = NULL;
+        }
     }
 };
